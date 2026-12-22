@@ -44,7 +44,8 @@ Sebuah perangkat IoT untuk memantau ketinggian air pada tandon dan mengendalikan
 
 ## Circuit
 
-Dokumentasi rangkaian dapat dilihat pada folder dokumentasi proyek ini.
+<img width="296" height="222" alt="image" src="https://github.com/user-attachments/assets/b39b2123-cb47-4228-be69-7d73c519cc0e" />
+
 
 
 ## Tentang Kami
