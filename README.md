@@ -44,7 +44,7 @@ Sebuah perangkat IoT untuk memantau ketinggian air pada tandon dan mengendalikan
 
 ## Circuit
 
-<img width="296" height="222" alt="image" src="https://github.com/user-attachments/assets/b39b2123-cb47-4228-be69-7d73c519cc0e" />
+<img width="558" height="383" alt="image" src="https://github.com/user-attachments/assets/d47031bf-21b9-4980-b3a9-6040b6bccb39" />
 
 
 
@@ -60,3 +60,6 @@ Kami merupakan anggota Kelompok 3:
 - Ahmad Zuhri Al Jauzi
 - Nisa Ulhamida
 - Siti Lirih Salsabila
+<img width="4032" height="3024" alt="WhatsApp Image 2026-12-22 at 22 50 30" src="https://github.com/user-attachments/assets/cb8ecdf1-3df2-4cbc-a665-ca375dd31328" />
+
+
